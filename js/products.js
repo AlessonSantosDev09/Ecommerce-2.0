@@ -90,6 +90,14 @@ const products = [
         description: "Aparelho de barbear rotativo com acessórios para nariz, limpeza facial e corte de cabelo."
     },
     {
+        id: 14,
+        name: "Câmera de Segurança Solar Wi-Fi IP65",
+        price: 100.00,
+        category: "Segurança",
+        image: "images/camera-solar.jpg",
+        description: "Câmera inteligente com painel solar, detecção de movimento, áudio bidirecional e visão noturna. Totalmente resistente à chuva (IP65) e controlada via App V3."
+    },
+    {
         id: 12,
         name: "Parafusadeira e Furadeira Impacto 48V",
         price: 100.00,
